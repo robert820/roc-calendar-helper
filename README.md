@@ -44,14 +44,14 @@
 
 | 檔案 | 大小 | VirusTotal |
 | --- | --- | --- |
-| `RocCalendarHelper.exe` | `5.35 MB` | [VirusTotal](https://www.virustotal.com/gui/file/702270f97952df6d1e32dc4677499d21e8a63ac9b4fc37229179ab708216e091) |
+| `RocCalendarHelper-v1.0.0.exe` | `5.35 MB` | [VirusTotal](https://www.virustotal.com/gui/file/702270f97952df6d1e32dc4677499d21e8a63ac9b4fc37229179ab708216e091) |
 
 <details><summary><strong>SHA-256 雜湊值與驗證指令</strong></summary>
 
 `702270f97952df6d1e32dc4677499d21e8a63ac9b4fc37229179ab708216e091`
 
 ```powershell
-certutil -hashfile RocCalendarHelper.exe SHA256
+certutil -hashfile RocCalendarHelper-v1.0.0.exe SHA256
 ```
 
 </details>
