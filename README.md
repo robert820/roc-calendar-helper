@@ -60,7 +60,7 @@ certutil -hashfile RocCalendarHelper-v1.0.0.exe SHA256
 
 | 作業系統 | 支援狀態 | 說明 |
 | --- | --- | --- |
-| Windows 11 / 10 (64-bit / 32-bit) | 完整支援 | 支援工作列與高 DPI 顯示 |
+| Windows 11 / 10 (64-bit) | 完整支援 | 現行 `RocCalendarHelper-v1.0.0.exe` 為 **64 位元（`x64` / `0x8664`）** 執行檔，僅支援 64 位元 Windows 10／11，支援工作列與高 DPI 顯示 |
 
 ## 支援與官方專頁
 
